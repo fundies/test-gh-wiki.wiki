@@ -1,0 +1,24 @@
+{{FuncTitle|b2d_fixture_get_shape|}}
+== Description ==
+
+Description...
+
+== Parameters ==
+
+{|
+! Parameter
+! Description
+|-
+| pars
+| description....
+|}
+
+== Return Values ==
+
+'''void''': This function does not return anything.
+
+== Example Call ==
+
+<pre class="edl">// demonstrates...
+b2d_fixture_get_shape();</pre>
+__NOTOC__ {{Function:ENIGMA}}
