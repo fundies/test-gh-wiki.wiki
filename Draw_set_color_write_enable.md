@@ -1,21 +1,21 @@
-__NOTOC__   {{-}}
+{{DISPLAYTITLE:draw_set_color_write_enable}}
+__NOTOC__ {{Function:GM}} {{Function:Undocumented}} {{-}}
 
-## Notation
+== Notation ==
 
-## Description
+{{func|draw_set_color_write_enable|}}
+== Description ==
 
 General description of the function.
 
-## Parameters
+== Parameters ==
 
-  - List parameters with a description of each.
+* List parameters with a description of each.
 
-## Return Values
+== Return Values ==
 
 Document return values.
 
-## Example Call
+== Example Call ==
 
-``` gml
-Example of using the function.
-```
+<pre class="gml">Example of using the function.</pre>
