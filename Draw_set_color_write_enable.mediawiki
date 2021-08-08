@@ -14,5 +14,3 @@ General description of the function.
 Document return values.
 
 == Example Call ==
-
-<pre class="gml">Example of using the function.</pre>
